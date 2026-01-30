@@ -4,7 +4,7 @@
 
 RecruitX is a comprehensive recruitment SaaS platform that automates candidate filtering through technical assessments and intelligent algorithms, transforming 120+ applicants into the perfect top 3 hires.
 
-## 🚀 Features
+##  Features
 
 ### For Students (Interns)
 - **Dashboard**: Complete profile tracking with circular progress indicator
@@ -25,7 +25,7 @@ RecruitX is a comprehensive recruitment SaaS platform that automates candidate f
 - **Audit Logs**: Complete trail of all assessment scores and system activities
 - **Insights Dashboard**: Real-time platform usage and performance metrics
 
-## 🎯 The "120-to-3" Funnel
+##  The "120-to-3" Funnel
 
 RecruitX implements a specialized sorting algorithm:
 
@@ -38,7 +38,7 @@ RecruitX implements a specialized sorting algorithm:
 4. **Step 3**: Auto-trigger mock interview invites for **Top 10%**
 5. **Output**: Final **Top 3** candidates highlighted for hiring
 
-## 🎨 Design System
+##  Design System
 
 ### SaaS Lite Theme
 - **Background**: `#F8FAFC` - Clean & Lite
@@ -52,7 +52,7 @@ RecruitX implements a specialized sorting algorithm:
 - **Minimalist aesthetic** with vibrant accents
 - **Responsive design** across all devices
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Framework**: Next.js 14+ with App Router
 - **Language**: TypeScript
@@ -60,7 +60,7 @@ RecruitX implements a specialized sorting algorithm:
 - **Font**: Inter (Google Fonts)
 - **State**: React Context API
 
-## 📦 Getting Started
+##  Getting Started
 
 ### Installation
 
@@ -85,7 +85,7 @@ npm start
 - **Interviewer Dashboard**: http://localhost:3000/interviewer
 - **Admin Console**: http://localhost:3000/admin
 
-## 📊 Scalability
+##  Scalability
 
 The platform is architected to handle:
 - **1000+** simultaneous code submissions
@@ -93,14 +93,14 @@ The platform is architected to handle:
 - **Automated** notification systems
 - **Concurrent** multi-campaign management
 
-## 🔒 Security & Compliance
+##  Security & Compliance
 
 - Role-based access control (RBAC)
 - Audit logging for all critical actions
 - University verification system
 - Secure code execution sandbox
 
-## 📝 Project Structure
+##  Project Structure
 
 ```
 RecruitX/
@@ -122,7 +122,7 @@ RecruitX/
 └── tailwind.config.ts    # Theme configuration
 ```
 
-## 🎯 Core Algorithm
+##  Core Algorithm
 
 The scoring engine (`lib/algorithms/scoringEngine.ts`) implements:
 
@@ -136,7 +136,7 @@ else if (rank <= top10%) status = "top10" → trigger interview
 else if (totalScore < 60%) status = "disqualified"
 ```
 
-## 🚀 Future Enhancements
+##  Future Enhancements
 
 - Real backend integration (PostgreSQL + Prisma)
 - Third-party code compilation APIs (Judge0/Piston)
@@ -144,11 +144,5 @@ else if (totalScore < 60%) status = "disqualified"
 - AI-powered code review
 - Analytics dashboards with charts
 - Mobile applications
-
-## 📄 License
-
-ISC License
-
----
 
 **Built with ❤️ by Dhruvin Patel, Alin Prajapati, Vishva Patel, and Akshat Ghiwala**
